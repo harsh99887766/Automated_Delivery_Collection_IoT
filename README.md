@@ -111,11 +111,6 @@ The Automatic Delivery Collection Box ensures secure, contactless delivery even 
 - Delivery box enclosure
 
 ---
-## Project Presentation
-
-You can view the project presentation slides here:  
-[Automatic Delivery Collection Box - Presentation (PPT)](https://github.com/atharva-godbole/Automatic_Delivery_Collection_IoT/blob/main/Smart%20delivery%20collection%20box_final.pptx)
----
 ## Contributing
 
 Contributions and suggestions are welcome! Feel free to open issues or submit pull requests to improve features or fix bugs.
